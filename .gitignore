@@ -1,0 +1,38 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# macOS
+.DS_Store
+._*
+
+# LangChain / Cache
+.langchain/
+.cache/
+
+# Data (sensitive)
+*.json
+!data/templates/*.json
+futong_cookies.json
+customers.csv
+contacts.xlsx

@@ -1,0 +1,52 @@
+# B2B Email Automation
+
+## 依赖
+
+```
+pandas>=2.0.0
+openai>=1.0.0
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+```
+
+## 安装
+
+```bash
+pip install -r requirements.txt
+```
+
+## 配置
+
+在 `.env` 文件中填入：
+
+```env
+# LLM 配置
+OPENAI_API_KEY=your_api_key_here
+OPENAI_BASE_URL=https://api.minimaxi.com/v1
+OPENAI_MODEL=MiniMax-M2.7
+
+# 邮件发送配置
+SMTP_HOST=smtp.exmail.qq.com
+SMTP_PORT=587
+EMAIL_FROM=your_email@example.com
+EMAIL_PASSWORD=your_email_password
+```
+
+## 目录结构
+
+```
+b2b-email-automation/
+├── config/              # 配置层
+├── data/
+│   ├── templates/       # 邮件模板
+│   └── contacts/        # 联系人数据
+├── processors/          # 数据处理器
+├── services/            # 服务层
+└── main.py             # 主入口
+```
+
+## 运行
+
+```bash
+python main.py
+```
